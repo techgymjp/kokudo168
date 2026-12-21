@@ -1122,6 +1122,7 @@
     const c = $('resCard');
     c.width = 1200; c.height = 630;
     const g = c.getContext('2d');
+    g.direction = 'ltr';
     const gr = g.createLinearGradient(0, 0, 0, 630);
     gr.addColorStop(0, '#22305e'); gr.addColorStop(0.6, '#b4566a'); gr.addColorStop(1, '#ffb15a');
     g.fillStyle = gr; g.fillRect(0, 0, 1200, 630);
@@ -1138,18 +1139,20 @@
     g.font = `400 72px ${Sprites.TITLE_FONT}`;
     g.fillStyle = '#ffd400'; g.fillText('酷道168号の星', 60, 110);
     g.font = `900 34px ${Sprites.FONT}`; g.fillStyle = '#fff';
+    g.direction = I18N.rtl ? 'rtl' : 'ltr';
     g.fillText(r.goal ? t('card.goal') : t('card.fail', { place: stageName(r.stage), km: r.km.toFixed(1) }), 60, 170);
+    g.direction = 'ltr';
     // ランク
     g.fillStyle = 'rgba(255,255,255,0.12)'; g.fillRect(60, 210, 300, 300);
     g.font = `400 220px ${Sprites.TITLE_FONT}`; g.textAlign = 'center';
     g.fillStyle = { S: '#ffd400', A: '#ff7a59', B: '#7fd1ff', C: '#a5e887', D: '#ddd', E: '#bbb' }[r.rank];
     g.fillText(r.rank, 210, 450);
-    g.font = `900 30px ${Sprites.FONT}`; g.fillStyle = '#fff'; g.fillText(I18N.lang === 'en' ? `“${t(r.titleKey)}”` : `「${t(r.titleKey)}」`, 210, 500, 290);
+    g.font = `900 30px ${Sprites.FONT}`; g.fillStyle = '#fff'; g.fillText(['ja', 'zh-TW'].includes(I18N.lang) ? `「${t(r.titleKey)}」` : `“${t(r.titleKey)}”`, 210, 500, 290);
     g.textAlign = 'left';
     const rows = [[r.goal ? 'TIME' : t('card.reach'), r.goal ? fmtTime(r.time) : `${r.km.toFixed(1)} km`], ['SCORE', r.score.toLocaleString()], [t('res.over'), t('card.cars', { n: r.overtakes })], [t('res.near'), t('card.times', { n: r.nearMiss })], [t('res.crash'), t('card.times', { n: r.crashes })], [t('res.top'), `${r.top} km/h`]];
     rows.forEach(([k, v], i) => {
       const y = 250 + i * 50;
-      g.font = `700 30px ${Sprites.FONT}`; g.fillStyle = '#ffd9a0'; g.fillText(k, 420, y);
+      g.font = `700 30px ${Sprites.FONT}`; g.fillStyle = '#ffd9a0'; g.fillText(k, 420, y, 185);
       g.font = `400 40px ${Sprites.TITLE_FONT}`; g.fillStyle = '#fff'; g.fillText(v, 620, y + 2);
     });
     // ルート線
@@ -1292,7 +1295,8 @@
     $('adPrivacyLink').addEventListener('click', e => { e.preventDefault(); Ads.showPrivacyOptions(); });
     if (NATIVE) document.body.classList.add('native');
     // 言語の切り替え（タイトル画面）
-    document.querySelectorAll('[data-lang]').forEach(b => b.addEventListener('click', () => I18N.setLang(b.dataset.lang)));
+    const langSel = $('langSel');
+    if (langSel) langSel.addEventListener('change', () => I18N.setLang(langSel.value));
     I18N.onChange(() => {
       buildProgressBar();
       showBest();

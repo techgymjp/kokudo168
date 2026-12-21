@@ -15,7 +15,7 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cpath d='M8 8h84q4 52-42 86Q4 60 8 8z' fill='%231f4fa8' stroke='%23fff' stroke-width='5'/%3E%3Ctext x='50' y='56' font-size='34' text-anchor='middle' fill='%23fff' font-family='sans-serif' font-weight='900'%3E168%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Noto+Sans+JP:wght@500;700;900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Noto+Sans+JP:wght@500;700;900&family=Noto+Sans:wght@500;700;900&family=Noto+Sans+KR:wght@500;700;900&family=Noto+Sans+TC:wght@500;700;900&family=Noto+Sans+Thai:wght@500;700;900&family=Noto+Sans+Arabic:wght@500;700;900&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -71,7 +71,7 @@
       <button id="btnStart" class="btn primary" data-i18n="title.start">走り出す</button>
       <button id="btnHowto" class="btn" data-i18n="title.howto">遊び方</button>
     </div>
-    <p class="lang-sel"><button class="lang-btn" data-lang="ja">日本語</button><button class="lang-btn" data-lang="en">English</button></p>
+    <p class="lang-sel"><label><span aria-hidden="true">🌐</span> <select id="langSel" aria-label="Language"></select></label></p>
     <!-- web-only: Web 版だけ。アプリには入れない（scripts/build-web.js の build:app が消す） -->
     <p class="store-link">📱 <a href="https://play.google.com/store/apps/details?id=jp.techgym.kokudo168" target="_blank" rel="noopener" data-i18n="store.android">Android アプリ版（Google Play）</a></p>
     <p class="store-link store-link-next">📱 <a href="https://apps.apple.com/jp/app/id6827757986" target="_blank" rel="noopener" data-i18n="store.ios">iPhone アプリ版（App Store）</a></p>
@@ -186,6 +186,21 @@
 
 <script src="js/build-info.js"></script>
 <script src="js/ads-config.js"></script>
+<script src="js/lang/ja.js"></script>
+<script src="js/lang/en.js"></script>
+<script src="js/lang/es.js"></script>
+<script src="js/lang/pt.js"></script>
+<script src="js/lang/de.js"></script>
+<script src="js/lang/fr.js"></script>
+<script src="js/lang/it.js"></script>
+<script src="js/lang/ko.js"></script>
+<script src="js/lang/zh-TW.js"></script>
+<script src="js/lang/id.js"></script>
+<script src="js/lang/ru.js"></script>
+<script src="js/lang/vi.js"></script>
+<script src="js/lang/tr.js"></script>
+<script src="js/lang/th.js"></script>
+<script src="js/lang/ar.js"></script>
 <script src="js/i18n.js"></script>
 <script src="js/audio.js"></script>
 <script src="js/ads.js"></script>

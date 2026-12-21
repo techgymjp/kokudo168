@@ -1,7 +1,7 @@
 'use strict';
 // すべての絵（スプライト・背景）をキャンバスで手続き生成する。画像ファイル不要。
 const Sprites = (() => {
-  const FONT = '"Noto Sans JP","Hiragino Kaku Gothic ProN","Yu Gothic","Meiryo",sans-serif';
+  const FONT = '"Noto Sans JP","Noto Sans","Noto Sans KR","Noto Sans TC","Noto Sans Thai","Noto Sans Arabic","Hiragino Kaku Gothic ProN","Yu Gothic","Meiryo",sans-serif';
   const TITLE_FONT = '"Dela Gothic One",' + FONT;
   const lib = {};
   const cars = {};

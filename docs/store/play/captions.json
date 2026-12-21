@@ -1,0 +1,527 @@
+{
+ "ja-JP": {
+  "title": "酷道168号の星：奈良・熊野を走るバイクレースゲーム",
+  "screenshots": [
+   {
+    "file": "1.jpg",
+    "scene": "2-iwafune",
+    "caption": "対向車をギリギリかわすバイクレース"
+   },
+   {
+    "file": "2.jpg",
+    "scene": "1-hirakata",
+    "caption": "遅い車をぶち抜け！最高速250km/h"
+   },
+   {
+    "file": "3.jpg",
+    "scene": "4-totsukawa",
+    "caption": "崖から落石！スリル満点の山道"
+   },
+   {
+    "file": "4.jpg",
+    "scene": "3-tunnel",
+    "caption": "長いトンネルを全開で駆け抜けろ"
+   },
+   {
+    "file": "5.jpg",
+    "scene": "5-hongu",
+    "caption": "熊野の絶景をめぐる180kmツーリング"
+   },
+   {
+    "file": "6.jpg",
+    "scene": "6-result",
+    "caption": "タイムとスコアでSランクを狙え"
+   }
+  ]
+ },
+ "en-US": {
+  "title": "Moto Rider Sim: Japan Mountain",
+  "screenshots": [
+   {
+    "file": "1.jpg",
+    "scene": "2-iwafune",
+    "caption": "Bike Racing on Narrow Mountain Roads"
+   },
+   {
+    "file": "2.jpg",
+    "scene": "1-hirakata",
+    "caption": "Overtake Traffic at 250 km/h"
+   },
+   {
+    "file": "3.jpg",
+    "scene": "4-totsukawa",
+    "caption": "Dodge Falling Rocks on Cliff Roads"
+   },
+   {
+    "file": "4.jpg",
+    "scene": "3-tunnel",
+    "caption": "Blast Through Long Tunnels"
+   },
+   {
+    "file": "5.jpg",
+    "scene": "5-hongu",
+    "caption": "Ride 180 km of Scenic Japan"
+   },
+   {
+    "file": "6.jpg",
+    "scene": "6-result",
+    "caption": "Beat Your Time and Earn S Rank"
+   }
+  ]
+ },
+ "es-419": {
+  "title": "Moto Rider: Montañas de Japón",
+  "screenshots": [
+   {
+    "file": "1.jpg",
+    "scene": "2-iwafune",
+    "caption": "Carreras de motos en caminos de montaña"
+   },
+   {
+    "file": "2.jpg",
+    "scene": "1-hirakata",
+    "caption": "Rebasa autos a 250 km/h"
+   },
+   {
+    "file": "3.jpg",
+    "scene": "4-totsukawa",
+    "caption": "Esquiva rocas en caminos de acantilado"
+   },
+   {
+    "file": "4.jpg",
+    "scene": "3-tunnel",
+    "caption": "Cruza túneles largos a toda velocidad"
+   },
+   {
+    "file": "5.jpg",
+    "scene": "5-hongu",
+    "caption": "Recorre 180 km de paisajes de Japón"
+   },
+   {
+    "file": "6.jpg",
+    "scene": "6-result",
+    "caption": "Mejora tu tiempo y logra el rango S"
+   }
+  ]
+ },
+ "pt-BR": {
+  "title": "Moto Rider: Montanhas do Japão",
+  "screenshots": [
+   {
+    "file": "1.jpg",
+    "scene": "2-iwafune",
+    "caption": "Corrida de moto em estradas de montanha"
+   },
+   {
+    "file": "2.jpg",
+    "scene": "1-hirakata",
+    "caption": "Ultrapasse carros a 250 km/h"
+   },
+   {
+    "file": "3.jpg",
+    "scene": "4-totsukawa",
+    "caption": "Desvie de pedras nas estradas do penhasco"
+   },
+   {
+    "file": "4.jpg",
+    "scene": "3-tunnel",
+    "caption": "Atravesse túneis longos a toda velocidade"
+   },
+   {
+    "file": "5.jpg",
+    "scene": "5-hongu",
+    "caption": "Percorra 180 km de paisagens do Japão"
+   },
+   {
+    "file": "6.jpg",
+    "scene": "6-result",
+    "caption": "Bata seu tempo e conquiste o rank S"
+   }
+  ]
+ },
+ "de-DE": {
+  "title": "Motorrad-Sim: Japans Berge",
+  "screenshots": [
+   {
+    "file": "1.jpg",
+    "scene": "2-iwafune",
+    "caption": "Motorrad-Rennen auf engen Bergstraßen"
+   },
+   {
+    "file": "2.jpg",
+    "scene": "1-hirakata",
+    "caption": "Überhole Autos mit 250 km/h"
+   },
+   {
+    "file": "3.jpg",
+    "scene": "4-totsukawa",
+    "caption": "Weiche Steinschlag an Felswänden aus"
+   },
+   {
+    "file": "4.jpg",
+    "scene": "3-tunnel",
+    "caption": "Mit Vollgas durch lange Tunnel"
+   },
+   {
+    "file": "5.jpg",
+    "scene": "5-hongu",
+    "caption": "180 km durch Japans schönste Landschaft"
+   },
+   {
+    "file": "6.jpg",
+    "scene": "6-result",
+    "caption": "Schlag deine Zeit und hol dir Rang S"
+   }
+  ]
+ },
+ "fr-FR": {
+  "title": "Moto Rider : route de montagne",
+  "screenshots": [
+   {
+    "file": "1.jpg",
+    "scene": "2-iwafune",
+    "caption": "Course de moto sur routes de montagne"
+   },
+   {
+    "file": "2.jpg",
+    "scene": "1-hirakata",
+    "caption": "Double les voitures à 250 km/h"
+   },
+   {
+    "file": "3.jpg",
+    "scene": "4-totsukawa",
+    "caption": "Évite les chutes de pierres"
+   },
+   {
+    "file": "4.jpg",
+    "scene": "3-tunnel",
+    "caption": "Fonce à travers de longs tunnels"
+   },
+   {
+    "file": "5.jpg",
+    "scene": "5-hongu",
+    "caption": "180 km à travers les paysages du Japon"
+   },
+   {
+    "file": "6.jpg",
+    "scene": "6-result",
+    "caption": "Bats ton temps, décroche le rang S"
+   }
+  ]
+ },
+ "it-IT": {
+  "title": "Moto Rider: strade di montagna",
+  "screenshots": [
+   {
+    "file": "1.jpg",
+    "scene": "2-iwafune",
+    "caption": "Gare in moto su strade di montagna"
+   },
+   {
+    "file": "2.jpg",
+    "scene": "1-hirakata",
+    "caption": "Sorpassa le auto a 250 km/h"
+   },
+   {
+    "file": "3.jpg",
+    "scene": "4-totsukawa",
+    "caption": "Schiva le frane lungo le scogliere"
+   },
+   {
+    "file": "4.jpg",
+    "scene": "3-tunnel",
+    "caption": "Sfreccia in lunghe gallerie"
+   },
+   {
+    "file": "5.jpg",
+    "scene": "5-hongu",
+    "caption": "180 km tra i paesaggi del Giappone"
+   },
+   {
+    "file": "6.jpg",
+    "scene": "6-result",
+    "caption": "Migliora il tempo e ottieni il rango S"
+   }
+  ]
+ },
+ "ko-KR": {
+  "title": "혹도 168호의 별: 일본 산악 바이크",
+  "screenshots": [
+   {
+    "file": "1.jpg",
+    "scene": "2-iwafune",
+    "caption": "좁은 산길을 달리는 오토바이 레이싱"
+   },
+   {
+    "file": "2.jpg",
+    "scene": "1-hirakata",
+    "caption": "시속 250km로 차를 추월하라"
+   },
+   {
+    "file": "3.jpg",
+    "scene": "4-totsukawa",
+    "caption": "절벽에서 떨어지는 낙석을 피하라"
+   },
+   {
+    "file": "4.jpg",
+    "scene": "3-tunnel",
+    "caption": "긴 터널을 전속력으로 돌파"
+   },
+   {
+    "file": "5.jpg",
+    "scene": "5-hongu",
+    "caption": "일본의 절경 180km 투어링"
+   },
+   {
+    "file": "6.jpg",
+    "scene": "6-result",
+    "caption": "기록을 갱신하고 S랭크에 도전"
+   }
+  ]
+ },
+ "zh-TW": {
+  "title": "酷道168號之星：日本山路機車",
+  "screenshots": [
+   {
+    "file": "1.jpg",
+    "scene": "2-iwafune",
+    "caption": "狹窄山路上的機車競速"
+   },
+   {
+    "file": "2.jpg",
+    "scene": "1-hirakata",
+    "caption": "以時速250公里超越車陣"
+   },
+   {
+    "file": "3.jpg",
+    "scene": "4-totsukawa",
+    "caption": "閃避懸崖落石"
+   },
+   {
+    "file": "4.jpg",
+    "scene": "3-tunnel",
+    "caption": "全速衝過長隧道"
+   },
+   {
+    "file": "5.jpg",
+    "scene": "5-hongu",
+    "caption": "穿越日本絕景180公里"
+   },
+   {
+    "file": "6.jpg",
+    "scene": "6-result",
+    "caption": "刷新紀錄，挑戰S級"
+   }
+  ]
+ },
+ "id": {
+  "title": "Moto Rider: Pegunungan Jepang",
+  "screenshots": [
+   {
+    "file": "1.jpg",
+    "scene": "2-iwafune",
+    "caption": "Balap Motor di Jalan Pegunungan"
+   },
+   {
+    "file": "2.jpg",
+    "scene": "1-hirakata",
+    "caption": "Salip Mobil di 250 km/jam"
+   },
+   {
+    "file": "3.jpg",
+    "scene": "4-totsukawa",
+    "caption": "Hindari Batu Jatuh dari Tebing"
+   },
+   {
+    "file": "4.jpg",
+    "scene": "3-tunnel",
+    "caption": "Melaju di Terowongan Panjang"
+   },
+   {
+    "file": "5.jpg",
+    "scene": "5-hongu",
+    "caption": "Jelajahi 180 km Pemandangan Jepang"
+   },
+   {
+    "file": "6.jpg",
+    "scene": "6-result",
+    "caption": "Pecahkan Rekor, Raih Peringkat S"
+   }
+  ]
+ },
+ "ru-RU": {
+  "title": "Мотогонка: горы Японии",
+  "screenshots": [
+   {
+    "file": "1.jpg",
+    "scene": "2-iwafune",
+    "caption": "Мотогонки по узким горным дорогам"
+   },
+   {
+    "file": "2.jpg",
+    "scene": "1-hirakata",
+    "caption": "Обгоняй машины на 250 км/ч"
+   },
+   {
+    "file": "3.jpg",
+    "scene": "4-totsukawa",
+    "caption": "Уворачивайся от камнепада"
+   },
+   {
+    "file": "4.jpg",
+    "scene": "3-tunnel",
+    "caption": "Пролетай длинные тоннели"
+   },
+   {
+    "file": "5.jpg",
+    "scene": "5-hongu",
+    "caption": "180 км живописных дорог Японии"
+   },
+   {
+    "file": "6.jpg",
+    "scene": "6-result",
+    "caption": "Побей рекорд и получи ранг S"
+   }
+  ]
+ },
+ "vi": {
+  "title": "Mô phỏng Đua Mô tô: Núi Nhật",
+  "screenshots": [
+   {
+    "file": "1.jpg",
+    "scene": "2-iwafune",
+    "caption": "Đua mô tô trên đường núi hẹp"
+   },
+   {
+    "file": "2.jpg",
+    "scene": "1-hirakata",
+    "caption": "Vượt xe ở tốc độ 250 km/h"
+   },
+   {
+    "file": "3.jpg",
+    "scene": "4-totsukawa",
+    "caption": "Né đá lở từ vách núi"
+   },
+   {
+    "file": "4.jpg",
+    "scene": "3-tunnel",
+    "caption": "Lao qua đường hầm dài"
+   },
+   {
+    "file": "5.jpg",
+    "scene": "5-hongu",
+    "caption": "Chinh phục 180 km cảnh đẹp Nhật Bản"
+   },
+   {
+    "file": "6.jpg",
+    "scene": "6-result",
+    "caption": "Phá kỷ lục, đạt hạng S"
+   }
+  ]
+ },
+ "tr-TR": {
+  "title": "Motor Yarışı: Japon Dağları",
+  "screenshots": [
+   {
+    "file": "1.jpg",
+    "scene": "2-iwafune",
+    "caption": "Dar Dağ Yollarında Motor Yarışı"
+   },
+   {
+    "file": "2.jpg",
+    "scene": "1-hirakata",
+    "caption": "250 km/sa Hızla Araçları Geç"
+   },
+   {
+    "file": "3.jpg",
+    "scene": "4-totsukawa",
+    "caption": "Uçurumdan Düşen Kayalardan Kaç"
+   },
+   {
+    "file": "4.jpg",
+    "scene": "3-tunnel",
+    "caption": "Uzun Tünellerden Hızla Geç"
+   },
+   {
+    "file": "5.jpg",
+    "scene": "5-hongu",
+    "caption": "Japonya'nın Manzaralı 180 km'si"
+   },
+   {
+    "file": "6.jpg",
+    "scene": "6-result",
+    "caption": "Rekorunu Kır, S Derecesi Kazan"
+   }
+  ]
+ },
+ "th": {
+  "title": "จำลองขี่มอไซค์: ภูเขาญี่ปุ่น",
+  "screenshots": [
+   {
+    "file": "1.jpg",
+    "scene": "2-iwafune",
+    "caption": "แข่งมอเตอร์ไซค์บนถนนภูเขาแคบ"
+   },
+   {
+    "file": "2.jpg",
+    "scene": "1-hirakata",
+    "caption": "แซงรถด้วยความเร็ว 250 กม./ชม."
+   },
+   {
+    "file": "3.jpg",
+    "scene": "4-totsukawa",
+    "caption": "หลบหินถล่มจากหน้าผา"
+   },
+   {
+    "file": "4.jpg",
+    "scene": "3-tunnel",
+    "caption": "พุ่งทะลุอุโมงค์ยาว"
+   },
+   {
+    "file": "5.jpg",
+    "scene": "5-hongu",
+    "caption": "ตะลุยเส้นทางวิวสวยญี่ปุ่น 180 กม."
+   },
+   {
+    "file": "6.jpg",
+    "scene": "6-result",
+    "caption": "ทำลายสถิติ คว้าแรงก์ S"
+   }
+  ]
+ },
+ "ar": {
+  "title": "محاكي الدراجة: جبال اليابان",
+  "screenshots": [
+   {
+    "file": "1.jpg",
+    "scene": "2-iwafune",
+    "caption": "سباق دراجات نارية على طرق جبلية ضيقة"
+   },
+   {
+    "file": "2.jpg",
+    "scene": "1-hirakata",
+    "caption": "تجاوز السيارات بسرعة 250 كم/س"
+   },
+   {
+    "file": "3.jpg",
+    "scene": "4-totsukawa",
+    "caption": "تفادَ الصخور المتساقطة من المنحدرات"
+   },
+   {
+    "file": "4.jpg",
+    "scene": "3-tunnel",
+    "caption": "انطلق عبر أنفاق طويلة"
+   },
+   {
+    "file": "5.jpg",
+    "scene": "5-hongu",
+    "caption": "180 كم من مناظر اليابان الخلابة"
+   },
+   {
+    "file": "6.jpg",
+    "scene": "6-result",
+    "caption": "حطّم رقمك واحصل على تصنيف S"
+   }
+  ]
+ }
+}

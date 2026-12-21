@@ -4,7 +4,7 @@
   --red: #d6312b;
   --blue: #1f4fa8;
   --panel: rgba(14, 20, 44, 0.88);
-  --font: "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Yu Gothic", Meiryo, sans-serif;
+  --font: "Noto Sans JP", "Noto Sans", "Noto Sans KR", "Noto Sans TC", "Noto Sans Thai", "Noto Sans Arabic", "Hiragino Kaku Gothic ProN", "Yu Gothic", Meiryo, sans-serif;
   --title: "Dela Gothic One", var(--font);
 }
 * { box-sizing: border-box; }
@@ -264,3 +264,20 @@ body:has(#touch:not([hidden])) .pause-btn { right: calc(max(12px, env(safe-area-
 /* 2 つ目のストアのリンクは間を詰める */
 .store-link.store-link-next { margin-top: 2px; }
 .panel .store-link.store-link-next { margin-top: -10px; }
+
+/* ---------- 言語の選択（15 言語） ---------- */
+#langSel { font: inherit; font-size: 14px; font-weight: 700; padding: 6px 12px; border-radius: 999px; border: 2px solid rgba(255,255,255,0.6); background: rgba(0,0,0,0.45); color: #fff; }
+#langSel option { color: #111; }
+@media (max-height: 500px) { #langSel { font-size: 12px; padding: 4px 10px; } }
+/* 日本語以外はキャッチコピーなどが長くなるので少し小さく */
+html:not([lang="ja"]) .lead { font-size: clamp(12px, 1.8vw, 15px); }
+/* アラビア語（右から左）：画面の左右にあるものは左右を入れ替える */
+html[dir="rtl"] .hud-stats { left: auto; right: max(14px, env(safe-area-inset-right)); }
+html[dir="rtl"] #toast { right: auto; left: max(14px, env(safe-area-inset-left)); border-left: none; border-right: 5px solid var(--red); transform: translateX(-120%); }
+html[dir="rtl"] #toast.show { transform: translateX(0); }
+html[dir="rtl"] .res-big span, html[dir="rtl"] .res-best { text-align: right; }
+html[dir="rtl"] .panel ul { padding-left: 0; padding-right: 1.2em; }
+html[dir="rtl"] .keys th { text-align: right; padding: 4px 0 4px 16px; }
+html[dir="rtl"] #hudBar, html[dir="rtl"] .hud-progress, html[dir="rtl"] .tpad, html[dir="rtl"] #touch { direction: ltr; }
+/* RTL でも数値・ロゴは左→右のまま */
+.logo, .res-big b, #result dd { direction: ltr; unicode-bidi: isolate; }
