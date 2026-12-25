@@ -1068,7 +1068,11 @@
   }
 
   // ---------------------------------------------------------------- シェア
-  const SHARE_URL = 'https://techgym.jp/column/claude-code-game-kokudo168/';
+  // 共有する URL は Web 版（GitHub Pages）。共有文には #酷道168号の星 #techgym を付ける
+  const SHARE_URL = 'https://techgymjp.github.io/kokudo168/';
+  const SHARE_TAGS = '#酷道168号の星 #techgym';
+  // X の hashtags パラメータ（言語ごとのタグ＋techgym。重複は除く）
+  function xTags() { const a = t('share.tags').split(',').map(s => s.trim()).filter(Boolean); if (!a.includes('techgym')) a.push('techgym'); return a.join(','); }
   function shareUrl() { return SHARE_URL; }
   function shareText() {
     const r = G.result;
@@ -1080,19 +1084,19 @@
     const text = shareText(), url = shareUrl();
     const e = encodeURIComponent;
     let href = '';
-    if (kind === 'x') href = `https://twitter.com/intent/tweet?text=${e(text)}${url ? `&url=${e(url)}` : ''}&hashtags=${e(t('share.tags'))}`;
-    if (kind === 'line') href = `https://social-plugins.line.me/lineit/share?url=${e(url || 'https://line.me')}&text=${e(text + (url ? '\n' + url : ''))}`;
-    if (kind === 'fb') href = `https://www.facebook.com/sharer/sharer.php?u=${e(url)}&quote=${e(text)}`;
+    if (kind === 'x') href = `https://twitter.com/intent/tweet?text=${e(text)}${url ? `&url=${e(url)}` : ''}&hashtags=${e(xTags())}`;
+    if (kind === 'line') href = `https://social-plugins.line.me/lineit/share?url=${e(url || 'https://line.me')}&text=${e(text + '\n' + SHARE_TAGS + (url ? '\n' + url : ''))}`;
+    if (kind === 'fb') href = `https://www.facebook.com/sharer/sharer.php?u=${e(url)}&quote=${e(text + '\n' + SHARE_TAGS)}`;
     if (href) window.open(href, '_blank', 'noopener,width=620,height=560');
   }
   async function nativeShare() {
     const text = shareText(), url = shareUrl();
     const capShare = plugin('Share');
     if (capShare) {
-      try { await capShare.share({ title: t('doc.title'), text: text + '\n#酷道168号の星', url, dialogTitle: t('share.dialog') }); } catch (e) { /* キャンセル */ }
+      try { await capShare.share({ title: t('doc.title'), text: text + '\n' + SHARE_TAGS, url, dialogTitle: t('share.dialog') }); } catch (e) { /* キャンセル */ }
       return;
     }
-    const data = { title: t('doc.title'), text: url ? text : text + '\n#酷道168号の星', url: url || undefined };
+    const data = { title: t('doc.title'), text: text + '\n' + SHARE_TAGS, url: url || undefined };
     try {
       const blob = await new Promise(res => $('resCard').toBlob(res, 'image/png'));
       if (blob) {
@@ -1103,7 +1107,7 @@
     try { await navigator.share(data); } catch (e) { /* キャンセル */ }
   }
   async function copyResult() {
-    const txt = shareText() + (shareUrl() ? '\n' + shareUrl() : '') + '\n#酷道168号の星';
+    const txt = shareText() + '\n' + SHARE_TAGS + (shareUrl() ? '\n' + shareUrl() : '');
     try { await navigator.clipboard.writeText(txt); showCopied(t('share.copied')); }
     catch (e) {
       const ta = document.createElement('textarea'); ta.value = txt; document.body.appendChild(ta); ta.select();

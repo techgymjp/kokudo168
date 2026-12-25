@@ -25,11 +25,17 @@ npx http-server -p 8080 .
 - 車や落石スレスレをすり抜けると「ギリギリ！」ボーナス（+0.5秒）
 - 衝突・落石で転倒するとタイムロス、崖やガードレールにこすると減速
 - 結果画面から X / LINE / Facebook / 端末の共有機能でシェア、結果画像の保存も可能
-  （シェアURLは `js/game.js` の `SHARE_URL`：https://techgym.jp/column/claude-code-game-kokudo168/ ）
+  （シェアURLは `js/game.js` の `SHARE_URL`：https://techgymjp.github.io/kokudo168/ ）
+
+## Web 版の公開
+
+Web 版は GitHub Pages で公開しています：https://techgymjp.github.io/kokudo168/
+既定ブランチに push すると `.github/workflows/pages.yml` が `npm run build` した `www/` を公開します。
+（`vercel.json` は旧公開先 Vercel 用。Google Play・AdMob に登録済みの URL があるため Vercel 側のプロジェクトは残しています）
 
 ## 表示言語
 
-日本語と英語に対応しています。端末の言語が日本語なら日本語、それ以外は英語で表示し、タイトル画面のボタンで切り替えられます（`js/i18n.js`）。
+15 言語（ja, en, es, pt, de, fr, it, ko, zh-TW, id, ru, vi, tr, th, ar）に対応しています。文言は `js/lang/<言語>.js`。端末の言語で自動選択し（該当がなければ英語）、タイトル画面の 🌐 で切り替えられます。アラビア語は右から左の表示です（`js/i18n.js`）。
 道路標識や看板など、風景に描かれた文字は日本の景色としてそのまま日本語です。
 
 ## コース（8区間）
