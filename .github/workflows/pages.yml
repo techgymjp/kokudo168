@@ -6,6 +6,7 @@ on:
     branches: [claude/festive-newton-kj9ayv]
     paths:
       - 'index.html'
+      - 'ogp.jpg'
       - 'css/**'
       - 'js/**'
       - 'assets/**'
